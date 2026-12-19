@@ -1376,7 +1376,6 @@ body.gallery-open {
 }
 
 /* ---------- بطاقة خدمات خمسات ---------- */
-.hero-service-cta { display: flex; margin-top: 13px; }
 .btn-khamsat {
   color: #241705;
   background: linear-gradient(135deg, #ffd979, #f3ad2d 58%, #e99a13);
@@ -1479,8 +1478,4 @@ body.gallery-open {
 .hero-service-btn:focus-visible {
   outline: 2px solid #f3ad2d;
   outline-offset: 4px;
-}
-@media (max-width: 560px) {
-  .hero-service-cta { width: 100%; }
-  .hero-service-cta .hero-service-btn { width: 100%; justify-content: center; }
 }
