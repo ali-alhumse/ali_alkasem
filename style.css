@@ -1448,3 +1448,30 @@ body.gallery-open {
   .btn-khamsat { animation: none; }
   .khamsat-service-card { transition: none; }
 }
+
+
+/* زر الوصول السريع لخدمة خمسات: يطابق زر استعراض المشاريع */
+.hero-service-btn {
+  min-width: 180px;
+  color: var(--amber);
+  background: transparent;
+  border: 1px solid var(--amber);
+  box-shadow: 0 5px 16px rgba(243, 173, 45, .08);
+  animation: none;
+}
+.hero-service-btn:hover,
+.hero-service-btn:active {
+  color: #241705;
+  background: #f3ad2d;
+  border-color: #f3ad2d;
+  box-shadow: 0 10px 24px rgba(243, 173, 45, .3);
+  transform: translateY(-2px);
+}
+.hero-service-btn:focus-visible {
+  outline: 2px solid #f3ad2d;
+  outline-offset: 4px;
+}
+@media (max-width: 560px) {
+  .hero-service-cta { width: 100%; }
+  .hero-service-cta .hero-service-btn { width: 100%; justify-content: center; }
+}
