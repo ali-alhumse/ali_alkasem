@@ -101,9 +101,9 @@ header, main, footer { position: relative; z-index: 1; }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: var(--nav-h); gap: 18px; }
 .logo { font-family: var(--font-mono); font-weight: 600; font-size: 1.15rem; color: var(--teal); letter-spacing: .5px; }
 .logo:hover { color: var(--cyan); }
-.brand-lockup { display: inline-flex; align-items: center; gap: 8px; flex: 0 0 auto; min-width: 0; }
+.brand-lockup { display: inline-flex; flex-direction: row; flex-wrap: nowrap; direction: rtl; align-items: center; gap: 8px; flex: 0 0 auto; min-width: 0; white-space: nowrap; }
 .brand-lockup:hover .logo { color: var(--cyan); }
-.brand-mark { display: block; width: auto; height: clamp(28px, 3.5vw, 36px); max-width: 64px; object-fit: contain; flex: 0 0 auto; }
+.brand-mark { display: block; width: clamp(52px, 6vw, 72px); height: auto; max-width: 72px; object-fit: contain; flex: 0 0 auto; }
 .nav-links { display: flex; align-items: center; gap: 6px; }
 .nav-links a { position: relative; padding: 8px 12px; font-size: .95rem; color: var(--muted); font-weight: 500; border-radius: 8px; transition: color .25s; }
 .nav-links a::after { content: ""; position: absolute; inset-inline: 12px; bottom: 2px; height: 2px; background: var(--teal); transform: scaleX(0); transform-origin: right; transition: transform .3s; border-radius: 2px; }
@@ -220,8 +220,8 @@ header, main, footer { position: relative; z-index: 1; }
 
 .avatar-frame {
   position: relative;
-  width: 82px;
-  height: 82px;
+  width: 116px;
+  height: 74px;
   flex-shrink: 0;
   border-radius: 18px;
   padding: 3px;
@@ -236,7 +236,6 @@ header, main, footer { position: relative; z-index: 1; }
   object-fit: contain;
   object-position: center;
   display: block;
-  padding: 4px;
   background: transparent;
 }
 
@@ -797,7 +796,7 @@ section { padding-block: clamp(72px, 9vw, 104px); }
     transform: translateX(-50%) translateY(-2px) !important;
   }
   .avatar-frame {
-    width: 68px;
+    width: 108px;
     height: 68px;
     border-radius: 15px;
   }
