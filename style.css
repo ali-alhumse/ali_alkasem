@@ -577,8 +577,8 @@ section { padding-block: clamp(72px, 9vw, 104px); }
 /* ---------- Footer ---------- */
 .footer { border-top: 1px solid var(--border); background: var(--bg2); padding-block: 50px 26px; margin-top: 30px; }
 .footer-inner { display: grid; gap: 28px; align-items: start; }
-.footer-brand-logo { display: inline-flex; align-items: center; width: fit-content; line-height: 0; }
-.footer-brand-logo img { display: block; width: clamp(78px, 9vw, 108px); height: auto; object-fit: contain; filter: none; opacity: 1; }
+.footer-main-logo { grid-column: 1 / -1; justify-self: center; display: flex; align-items: center; line-height: 0; }
+.footer-main-logo img { display: block; width: clamp(78px, 9vw, 108px); height: auto; object-fit: contain; filter: none; opacity: 1; }
 .footer-brand p { color: var(--muted); margin-top: 12px; max-width: 38ch; font-size: .92rem; }
 .footer-nav { display: flex; flex-wrap: wrap; gap: 18px; }
 .footer-nav a { color: var(--muted); font-size: .92rem; transition: color .25s; }
@@ -587,7 +587,7 @@ section { padding-block: clamp(72px, 9vw, 104px); }
 .footer-social a { width: 42px; height: 42px; display: grid; place-items: center; border: 1px solid var(--border); border-radius: 11px; color: var(--muted); transition: color .25s, border-color .25s, transform .25s; }
 .footer-social a:hover { color: var(--teal); border-color: var(--teal); transform: translateY(-3px); }
 .footer-social a.footer-whatsapp:hover { color: #25d366; border-color: #25d366; box-shadow: 0 0 15px rgba(37, 211, 102, .35); }
-.footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin-top: 36px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: .84rem; }
+.footer-bottom { display: flex; flex-wrap: wrap; justify-content: center; text-align: center; gap: 10px; margin-top: 36px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); font-size: .84rem; }
 
 /* ---------- زر العودة للأعلى ---------- */
 .back-top { position: fixed; bottom: 24px; inset-inline-end: 24px; width: 46px; height: 46px; display: grid; place-items: center; border-radius: 50%; background: var(--surface); border: 1px solid var(--border); color: var(--teal); box-shadow: var(--shadow); z-index: 40; opacity: 0; pointer-events: none; transform: translateY(14px); transition: opacity .3s, transform .3s, background .25s, color .25s; }
