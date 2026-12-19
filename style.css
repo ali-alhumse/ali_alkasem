@@ -1464,3 +1464,32 @@ body.gallery-open {
   outline: 2px solid #f3ad2d;
   outline-offset: 4px;
 }
+
+
+/* شاشة تحميل قصيرة بشعار الموقع */
+.page-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: grid;
+  place-items: center;
+  background: #070f1e;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity .28s ease, visibility .28s ease;
+}
+.page-loader img {
+  display: block;
+  width: clamp(170px, 28vw, 270px);
+  max-width: 70vw;
+  height: auto;
+  animation: loader-mark-breathe 1.8s ease-in-out infinite;
+}
+.page-loader.is-hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+@keyframes loader-mark-breathe {
+  0%, 100% { opacity: .78; transform: scale(.97); }
+  50% { opacity: 1; transform: scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-loader, .page-loader img { transition: none; animation: none; }
+}

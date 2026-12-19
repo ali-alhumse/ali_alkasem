@@ -9,6 +9,24 @@
 /* 0) تفعيل الحركات فقط عندما يعمل JS (حماية من اختفاء الأقسام) */
 document.documentElement.classList.add('js');
 
+/* شاشة شعار مؤقتة، تُغلق عند اكتمال تحميل موارد الصفحة */
+const pageLoader = document.getElementById('pageLoader');
+if (pageLoader) {
+  let pageLoaderClosed = false;
+  const closePageLoader = () => {
+    if (pageLoaderClosed) return;
+    pageLoaderClosed = true;
+    pageLoader.classList.add('is-hidden');
+    window.setTimeout(() => pageLoader.remove(), 350);
+  };
+  if (document.readyState === 'complete') {
+    window.requestAnimationFrame(closePageLoader);
+  } else {
+    window.addEventListener('load', closePageLoader, { once: true });
+    window.setTimeout(closePageLoader, 10000);
+  }
+}
+
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* تخزين آمن (قد يكون محظورًا في بعض بيئات المعاينة) */
