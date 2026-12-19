@@ -101,6 +101,9 @@ header, main, footer { position: relative; z-index: 1; }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: var(--nav-h); gap: 18px; }
 .logo { font-family: var(--font-mono); font-weight: 600; font-size: 1.15rem; color: var(--teal); letter-spacing: .5px; }
 .logo:hover { color: var(--cyan); }
+.brand-lockup { display: inline-flex; align-items: center; gap: 8px; flex: 0 0 auto; min-width: 0; }
+.brand-lockup:hover .logo { color: var(--cyan); }
+.brand-mark { display: block; width: auto; height: clamp(28px, 3.5vw, 36px); max-width: 64px; object-fit: contain; flex: 0 0 auto; }
 .nav-links { display: flex; align-items: center; gap: 6px; }
 .nav-links a { position: relative; padding: 8px 12px; font-size: .95rem; color: var(--muted); font-weight: 500; border-radius: 8px; transition: color .25s; }
 .nav-links a::after { content: ""; position: absolute; inset-inline: 12px; bottom: 2px; height: 2px; background: var(--teal); transform: scaleX(0); transform-origin: right; transition: transform .3s; border-radius: 2px; }
