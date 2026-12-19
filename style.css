@@ -99,10 +99,7 @@ header, main, footer { position: relative; z-index: 1; }
 .nav { position: fixed; inset: 0 0 auto 0; z-index: 50; transition: background .3s, border-color .3s, box-shadow .3s; border-bottom: 1px solid transparent; }
 .nav.scrolled { background: var(--bg); background: color-mix(in srgb, var(--bg) 84%, transparent); backdrop-filter: blur(12px); border-bottom-color: var(--border); box-shadow: 0 8px 30px rgba(0, 0, 0, .18); }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: var(--nav-h); gap: 18px; }
-.logo { font-family: var(--font-mono); font-weight: 600; font-size: 1.15rem; color: var(--teal); letter-spacing: .5px; }
-.logo:hover { color: var(--cyan); }
 .brand-lockup { display: inline-flex; flex-direction: row; flex-wrap: nowrap; direction: rtl; align-items: center; gap: 8px; flex: 0 0 auto; min-width: 0; white-space: nowrap; }
-.brand-lockup:hover .logo { color: var(--cyan); }
 .brand-mark { display: block; width: clamp(52px, 6vw, 72px); height: auto; max-width: 72px; object-fit: contain; flex: 0 0 auto; }
 .nav-links { display: flex; align-items: center; gap: 6px; }
 .nav-links a { position: relative; padding: 8px 12px; font-size: .95rem; color: var(--muted); font-weight: 500; border-radius: 8px; transition: color .25s; }
@@ -237,6 +234,9 @@ header, main, footer { position: relative; z-index: 1; }
   object-position: center;
   display: block;
   background: transparent;
+  filter: none;
+  opacity: 1;
+  mix-blend-mode: normal;
 }
 
 .avatar-status {
@@ -577,7 +577,8 @@ section { padding-block: clamp(72px, 9vw, 104px); }
 /* ---------- Footer ---------- */
 .footer { border-top: 1px solid var(--border); background: var(--bg2); padding-block: 50px 26px; margin-top: 30px; }
 .footer-inner { display: grid; gap: 28px; align-items: start; }
-.footer-brand .logo { font-size: 1.3rem; }
+.footer-brand-logo { display: inline-flex; align-items: center; width: fit-content; line-height: 0; }
+.footer-brand-logo img { display: block; width: clamp(78px, 9vw, 108px); height: auto; object-fit: contain; filter: none; opacity: 1; }
 .footer-brand p { color: var(--muted); margin-top: 12px; max-width: 38ch; font-size: .92rem; }
 .footer-nav { display: flex; flex-wrap: wrap; gap: 18px; }
 .footer-nav a { color: var(--muted); font-size: .92rem; transition: color .25s; }
