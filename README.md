@@ -66,7 +66,7 @@ portfolio/
 
 | القناة            | الرابط                                                    |
 | ----------------- | --------------------------------------------------------- |
-| البريد الإلكتروني | [alialhumse820@gmail.com](mailto:alialhumse820@gmail.com) |
+| البريد الإلكتروني | [ali-dev@ali-alkasem.me](mailto:ali-dev@ali-alkasem.me) |
 | الهاتف            | [+30 699 877 6306](tel:+306998776306)                     |
 | GitHub            | [github.com/ali-alhumse](https://github.com/ali-alhumse)  |
 

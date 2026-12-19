@@ -307,7 +307,7 @@ if (contactForm) {
     }
     const subject = encodeURIComponent('رسالة من البورتفوليو - ' + name);
     const body = encodeURIComponent('الاسم: ' + name + '\nالبريد: ' + email + '\n\n' + msg);
-    window.location.href = 'mailto:alialhumse820@gmail.com?subject=' + subject + '&body=' + body;
+    window.location.href = 'mailto:ali-dev@ali-alkasem.me?subject=' + subject + '&body=' + body;
   });
 }
 
